@@ -12,6 +12,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         File file = new File("resources" + File.separator + "config.ser");
+        file.getParentFile().mkdirs();
         Settings s;
         try {
             if (file.createNewFile()) {
